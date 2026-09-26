@@ -1,5 +1,32 @@
 # Palmo documentation
 
+## How to use
+
+Install the library, create a new Palmo instance and call generators to get your mock data.
+
+```php
+require_once './vendor/autoload.php';
+
+$palmo = new Palmo();
+
+// Generate a random number
+$number = $palmo->number->int();
+
+// Generate a random alphanumeric string
+$string = $palmo->string->alphanum();
+
+// Generate a Lorem ipsum paragraph
+$lorem = $palmo->lorem->paragraph();
+
+// Generate a random user email
+$email = $palmo->contact->email();
+
+// Generate a random domain name
+$domain = $palmo->net->domain();
+```
+
+Check the documentation below to find your requested generator.
+
 ## Generators
 ### PalmoAddress
 
