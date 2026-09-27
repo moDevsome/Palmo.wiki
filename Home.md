@@ -5,6 +5,9 @@
 Install the library, create a new Palmo instance and call generators to get your mock data.
 
 ```php
+<?php
+use moDevsome\Palmo\Palmo;
+
 require_once './vendor/autoload.php';
 
 $palmo = new Palmo();
