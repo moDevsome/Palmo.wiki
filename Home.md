@@ -63,25 +63,31 @@ Check the documentation below to find your requested generator.
 * @param StreetType $streetType - An optionnal street type
 * @param bool $numberWithLetter - If true, complete the number with a letter
 * @return Address - A random address object
-<br>`gen(`
+<br>`gen(Country|null $country = null, PostalCodeFormat|null $postalCodeFormat = null, StreetType|null $streetType = null, bool $numberWithLetter = false): Address`
 
 ### PalmoBool
 
 **Generate random boolean value**
-* @return bool A random boolean value
+* @return bool - A random boolean value
 <br>`gen(): bool`
 
 ### PalmoBusiness
 
 **Generate random company name**
 * @param int $maxLength
-* @return string A random company name
+* @return string - A random company name
 <br>`company(int $maxLength = 20): string`
 
 **Generate random product**
 * @param int $maxLength
-* @return string A random product name
+* @return string - A random product name
 <br>`product(int $maxLength = 20): string`
+
+### PalmoColor
+
+**Generate random color object**
+* @return Color - A random color object
+<br>`gen(): Color`
 
 ### PalmoContact
 
@@ -106,6 +112,24 @@ Check the documentation below to find your requested generator.
 * @throws InvalidArgumentException
 * @return DateTime A random date time object
 <br>`gen(DateTimeMoment|null $moment = null, int $minimumYearDelta = 1, int $maximumYearDelta = 30): DateTime`
+
+### PalmoId
+
+**Generate a random int32 as DB row id value**
+* @return int
+<br>`int(): int`
+
+**Generate a random guid, DO NOT USE IT as safe guid generator**
+* @return string
+<br>`guid(): string`
+
+**Generate a random string similar to ulid string, this is not a real complient ulid string, DO NOT USE IT as safe ulid generator**
+* @return string
+<br>`ulid(): string`
+
+**Generate a random string similar to uuid string, this is not a real complient uuid string, DO NOT USE IT as safe uuid generator**
+* @return string
+<br>`uuid(): string`
 
 ### PalmoLorem
 
@@ -171,6 +195,10 @@ Check the documentation below to find your requested generator.
 **Generate a random person birthdate**
 * @return string - A ramdom birthdate with the following format: Y-m-d
 <br>`birthDate(): string`
+
+**Generate a random job**
+* @return string
+<br>`job(): string`
 
 **Generate a random person object**
 * @param int $lastNameMaxLength - Max length of the last name string
